@@ -1,0 +1,11 @@
+{
+  "plugins": [],
+  "templates": {
+    "cleverLinks": false,
+    "monospaceLinks": true
+  },
+  "opts": {
+    "recurse": true,
+    "destination": "./docs"
+  }
+}
